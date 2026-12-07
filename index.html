@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Garda Mesin | Sparepart Kompresor, Pompa Air & Perkakas</title>
+  <meta name="description" content="Toko teknik di Denpasar: sparepart kompresor, pompa air, perkakas listrik, dan piston mesin. Kirim ke seluruh Indonesia.">
+
+  <!-- Font: Archivo (judul & teks) + IBM Plex Mono (kode barang & label) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Bar kecil paling atas ===== -->
+  <div class="utility">
+    <div class="container utility__inner">
+      <span>Buka Senin–Sabtu, 08.00–17.00 · Denpasar, Bali</span>
+      <nav class="utility__links">
+        <span>WhatsApp 08xx-xxxx-xxxx</span>
+        <i>|</i>
+        <a href="#/favorit">Favorit</a>
+        <i>|</i>
+        <a href="#/keranjang">Keranjang</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#/" class="logo" aria-label="Garda Mesin - Beranda">
+        <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M16 1.5l12.6 7.25v14.5L16 30.5 3.4 23.25V8.75z" fill="currentColor"/>
+          <circle cx="16" cy="16" r="6" fill="#ffc629"/>
+          <circle cx="16" cy="16" r="2.6" fill="currentColor"/>
+        </svg>
+        <span class="logo__word">Garda<b>Mesin</b></span>
+      </a>
+
+      <nav class="nav" aria-label="Menu utama">
+        <a href="#/produk" data-nav="semua">Semua Produk</a>
+        <a href="#/produk?kategori=kompresor" data-nav="kompresor">Kompresor</a>
+        <a href="#/produk?kategori=pompa" data-nav="pompa">Pompa Air</a>
+        <a href="#/produk?kategori=perkakas" data-nav="perkakas">Perkakas</a>
+        <a href="#/produk?kategori=mesin" data-nav="mesin">Part Mesin</a>
+      </nav>
+
+      <div class="header__right">
+        <form class="search js-search" role="search">
+          <button type="submit" class="search__btn" aria-label="Cari">
+            <svg viewBox="0 0 24 24" class="ui"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20 20"/></svg>
+          </button>
+          <input type="search" class="js-search-input" placeholder="Cari part, mis. check valve" aria-label="Cari produk">
+        </form>
+
+        <a href="#/favorit" class="icon-btn hide-sm" aria-label="Favorit">
+          <svg viewBox="0 0 24 24" class="ui"><path d="M16.8 4.5c-1.9 0-3.6 1-4.8 2.6-1.2-1.6-2.9-2.6-4.8-2.6C4.3 4.5 2 6.9 2 9.8 2 15.4 12 20 12 20s10-4.6 10-10.2c0-2.9-2.3-5.3-5.2-5.3z"/></svg>
+        </a>
+
+        <a href="#/keranjang" class="icon-btn bagbtn" aria-label="Keranjang">
+          <svg viewBox="0 0 24 24" class="ui"><path d="M8 8V6.5a4 4 0 0 1 8 0V8"/><path d="M4.5 8h15l-1 13h-13z"/></svg>
+          <span class="bag__count" id="cartCount"></span>
+        </a>
+
+        <button class="icon-btn menu-btn" data-action="menu" aria-label="Buka menu">
+          <svg viewBox="0 0 24 24" class="ui"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Bar promo (teks berganti otomatis) ===== -->
+  <div class="promo-bar">
+    <p id="promoText"></p>
+  </div>
+
+  <!-- ===== Konten halaman (diisi oleh js/app.js) ===== -->
+  <main id="app" class="container main"></main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h4>Belanja</h4>
+          <a href="#/produk?kategori=kompresor">Sparepart Kompresor</a>
+          <a href="#/produk?kategori=pompa">Pompa Air</a>
+          <a href="#/produk?kategori=perkakas">Perkakas Listrik</a>
+          <a href="#/produk?kategori=mesin">Sparepart Mesin</a>
+        </div>
+        <div>
+          <h4>Bantuan</h4>
+          <a href="#/keranjang">Keranjang Saya</a>
+          <a href="#/favorit">Favorit</a>
+          <span>Pengiriman & Pembayaran</span>
+          <span>Garansi tukar 7 hari</span>
+        </div>
+        <div>
+          <h4>Toko</h4>
+          <span>Garda Mesin</span>
+          <span>Denpasar, Bali</span>
+          <span>Senin–Sabtu, 08.00–17.00</span>
+        </div>
+        <div>
+          <h4>Kontak</h4>
+          <span>WhatsApp: 08xx-xxxx-xxxx</span>
+          <span>Email: halo@gardamesin.id</span>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span class="footer__loc">
+          <svg viewBox="0 0 24 24" class="ui"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.8 3.8 5.8 3.8 9s-1.3 6.2-3.8 9c-2.5-2.8-3.8-5.8-3.8-9S9.5 5.8 12 3z"/></svg>
+          Indonesia
+        </span>
+        <span>© <span id="year"></span> Garda Mesin. Semua hak dilindungi.</span>
+        <span class="footer__legal"><span>Syarat & Ketentuan</span><span>Kebijakan Privasi</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Menu samping (HP) ===== -->
+  <div class="drawer" id="drawer">
+    <div class="drawer__shade" data-action="close-menu"></div>
+    <aside class="drawer__panel" aria-label="Menu">
+      <button class="icon-btn drawer__close" data-action="close-menu" aria-label="Tutup menu">
+        <svg viewBox="0 0 24 24" class="ui"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <form class="search search--drawer js-search" role="search">
+        <button type="submit" class="search__btn" aria-label="Cari">
+          <svg viewBox="0 0 24 24" class="ui"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20 20"/></svg>
+        </button>
+        <input type="search" class="js-search-input" placeholder="Cari produk" aria-label="Cari produk">
+      </form>
+      <nav class="drawer__nav">
+        <a href="#/produk">Semua Produk</a>
+        <a href="#/produk?kategori=kompresor">Sparepart Kompresor</a>
+        <a href="#/produk?kategori=pompa">Pompa Air</a>
+        <a href="#/produk?kategori=perkakas">Perkakas Listrik</a>
+        <a href="#/produk?kategori=mesin">Sparepart Mesin</a>
+      </nav>
+      <p class="drawer__note">Ragu part-nya cocok? Kirim foto part lama ke WhatsApp 08xx-xxxx-xxxx.</p>
+      <div class="drawer__links">
+        <a href="#/keranjang">Keranjang</a>
+        <a href="#/favorit">Favorit</a>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ===== Popup "Ditambahkan ke Keranjang" ===== -->
+  <div class="bagpop-shade" data-action="close-pop"></div>
+  <div class="bagpop" id="bagPop" role="dialog" aria-live="polite"></div>
+
+  <!-- Notifikasi kecil -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- JS: data produk dulu, lalu logika aplikasi -->
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
